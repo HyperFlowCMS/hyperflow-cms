@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /admin
+Disallow: /core/
+Disallow: /inc/
+
+# Замените домен на ваш при установке на свой сайт
+Sitemap: https://demo.hyper-flow.ru/sitemap.xml
